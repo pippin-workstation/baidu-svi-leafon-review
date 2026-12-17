@@ -1,0 +1,9 @@
+{
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "max_roundtrip_error_m": 0.14523187680810395,
+  "threshold_m": 1.0,
+  "output": "test_individual_forward_inverse_pairs (test_coordinates.CoordinateConversionTests.test_individual_forward_inverse_pairs) ... ok\ntest_mercator_coordinates_are_finite_and_scaled (test_coordinates.CoordinateConversionTests.test_mercator_coordinates_are_finite_and_scaled) ... ok\ntest_sdata_hundredths_of_mercator_units (test_coordinates.CoordinateConversionTests.test_sdata_hundredths_of_mercator_units) ... ok\ntest_shanghai_round_trip_under_one_metre (test_coordinates.CoordinateConversionTests.test_shanghai_round_trip_under_one_metre) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.001s\n\nOK\n"
+}

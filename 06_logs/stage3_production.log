@@ -1,0 +1,143 @@
+2026-12-16 06:54:29,890 INFO Stage 3 production started: {'source': 'D:\\XZP\\baidu_svi_leafon_2026-12\\census\\quality_gated_selected.csv', 'manifest': 'manifest_inner_smoke.csv', 'report': 'stage3_inner_smoke.json', 'verify_report': 'verify_report_inner_smoke.txt', 'limit': 24, 'seed': 44, 'rate': 8.0, 'concurrency': 8, 'jpeg_quality': 92, 'retry_passes': 2, 'min_free_gb': 20.0}
+2026-12-16 06:54:29,954 INFO Selected=24 cached=0 pending=24 estimated_remaining_GB=0.03 disk_free_GB=641.94
+2026-12-16 06:55:17,690 INFO pass_0 progress=24/24 processed=24 tiles=384 request_rate=8.03/s error_rate=0.00% ETA_h=0.00 disk_free_GB=641.9
+2026-12-16 06:55:17,698 INFO Download passes complete; verifying 24 generated files
+2026-12-16 06:55:18,530 INFO Verification progress=24/24 invalid=0 ETA_h=0.00
+2026-12-16 06:55:18,546 INFO Stage 3 production finished in 48.7 seconds: success=23 partial=1 failed=0 invalid=0
+2026-12-16 06:55:27,525 INFO Stage 3 production started: {'source': 'D:\\XZP\\baidu_svi_leafon_2026-12\\census\\quality_gated_selected.csv', 'manifest': 'manifest_inner.csv', 'report': 'stage3_inner_report.json', 'verify_report': 'verify_report_inner.txt', 'limit': None, 'seed': 42, 'rate': 8.0, 'concurrency': 8, 'jpeg_quality': 92, 'retry_passes': 2, 'min_free_gb': 20.0}
+2026-12-16 06:55:27,773 INFO Selected=45850 cached=524 pending=45326 estimated_remaining_GB=48.52 disk_free_GB=641.91
+2026-12-16 07:12:12,542 INFO pass_0 progress=1024/45850 processed=500 tiles=16384 request_rate=8.00/s error_rate=0.00% ETA_h=25.03 disk_free_GB=641.4
+2026-12-16 07:28:53,606 INFO pass_0 progress=1524/45850 processed=1000 tiles=24384 request_rate=8.00/s error_rate=0.00% ETA_h=24.70 disk_free_GB=640.9
+2026-12-16 07:45:33,836 INFO pass_0 progress=2024/45850 processed=1500 tiles=32384 request_rate=8.00/s error_rate=0.00% ETA_h=24.40 disk_free_GB=640.4
+2026-12-16 08:02:14,904 INFO pass_0 progress=2524/45850 processed=2000 tiles=40384 request_rate=8.00/s error_rate=0.00% ETA_h=24.11 disk_free_GB=639.9
+2026-12-16 08:18:53,942 INFO pass_0 progress=3024/45850 processed=2500 tiles=48384 request_rate=8.00/s error_rate=0.00% ETA_h=23.82 disk_free_GB=639.4
+2026-12-16 08:35:31,939 INFO pass_0 progress=3524/45850 processed=3000 tiles=56384 request_rate=8.00/s error_rate=0.00% ETA_h=23.53 disk_free_GB=638.9
+2026-12-16 08:48:38,832 WARNING Request attempt 1/5 failed for pdata: 502 Server Error: Bad Gateway for url: https://mapsv0.bdimg.com/?qt=pdata&sid=01000300001310111526468045E&pos=2_5&z=4
+2026-12-16 08:48:47,509 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-16 08:49:11,625 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-16 08:49:20,018 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-16 08:49:23,107 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-16 08:49:26,464 WARNING Request attempt 1/5 failed for pdata: 500 Server Error: Internal Server Error for url: https://mapsv0.bdimg.com/?qt=pdata&sid=01000300001310120834207585P&pos=1_4&z=4
+2026-12-16 08:49:26,476 WARNING Request attempt 1/5 failed for pdata: 500 Server Error: Internal Server Error for url: https://mapsv0.bdimg.com/?qt=pdata&sid=01000300001310111653218435P&pos=1_2&z=4
+2026-12-16 08:52:14,859 INFO pass_0 progress=4024/45850 processed=3500 tiles=64384 request_rate=8.00/s error_rate=0.01% ETA_h=23.26 disk_free_GB=638.4
+2026-12-16 09:08:54,137 INFO pass_0 progress=4524/45850 processed=4000 tiles=72384 request_rate=8.00/s error_rate=0.01% ETA_h=22.98 disk_free_GB=637.9
+2026-12-16 09:25:32,503 INFO pass_0 progress=5024/45850 processed=4500 tiles=80384 request_rate=8.00/s error_rate=0.01% ETA_h=22.69 disk_free_GB=637.4
+2026-12-16 09:42:13,700 INFO pass_0 progress=5524/45850 processed=5000 tiles=88384 request_rate=8.00/s error_rate=0.01% ETA_h=22.42 disk_free_GB=636.9
+2026-12-16 09:58:57,259 INFO pass_0 progress=6024/45850 processed=5500 tiles=96384 request_rate=8.00/s error_rate=0.01% ETA_h=22.14 disk_free_GB=636.3
+2026-12-16 10:15:37,321 INFO pass_0 progress=6524/45850 processed=6000 tiles=104384 request_rate=8.00/s error_rate=0.01% ETA_h=21.87 disk_free_GB=635.7
+2026-12-16 10:32:15,127 INFO pass_0 progress=7024/45850 processed=6500 tiles=112384 request_rate=8.00/s error_rate=0.01% ETA_h=21.58 disk_free_GB=635.1
+2026-12-16 10:48:54,915 INFO pass_0 progress=7524/45850 processed=7000 tiles=120384 request_rate=8.00/s error_rate=0.01% ETA_h=21.30 disk_free_GB=634.5
+2026-12-16 11:05:33,301 INFO pass_0 progress=8024/45850 processed=7500 tiles=128384 request_rate=8.00/s error_rate=0.01% ETA_h=21.02 disk_free_GB=634.0
+2026-12-16 11:22:14,796 INFO pass_0 progress=8524/45850 processed=8000 tiles=136384 request_rate=8.00/s error_rate=0.01% ETA_h=20.75 disk_free_GB=633.5
+2026-12-16 11:38:53,424 INFO pass_0 progress=9024/45850 processed=8500 tiles=144384 request_rate=8.00/s error_rate=0.01% ETA_h=20.47 disk_free_GB=632.9
+2026-12-16 11:55:32,316 INFO pass_0 progress=9524/45850 processed=9000 tiles=152384 request_rate=8.00/s error_rate=0.00% ETA_h=20.19 disk_free_GB=632.4
+2026-12-16 12:12:15,234 INFO pass_0 progress=10024/45850 processed=9500 tiles=160384 request_rate=8.00/s error_rate=0.00% ETA_h=19.91 disk_free_GB=631.8
+2026-12-16 12:28:54,498 INFO pass_0 progress=10524/45850 processed=10000 tiles=168384 request_rate=8.00/s error_rate=0.00% ETA_h=19.63 disk_free_GB=631.2
+2026-12-16 12:45:33,563 INFO pass_0 progress=11024/45850 processed=10500 tiles=176384 request_rate=8.00/s error_rate=0.00% ETA_h=19.35 disk_free_GB=630.6
+2026-12-16 13:02:17,654 INFO pass_0 progress=11524/45850 processed=11000 tiles=184384 request_rate=8.00/s error_rate=0.00% ETA_h=19.08 disk_free_GB=630.0
+2026-12-16 13:18:56,537 INFO pass_0 progress=12024/45850 processed=11500 tiles=192384 request_rate=8.00/s error_rate=0.00% ETA_h=18.80 disk_free_GB=629.5
+2026-12-16 13:35:33,249 INFO pass_0 progress=12524/45850 processed=12000 tiles=200384 request_rate=8.00/s error_rate=0.00% ETA_h=18.52 disk_free_GB=628.9
+2026-12-16 13:52:16,769 INFO pass_0 progress=13024/45850 processed=12500 tiles=208384 request_rate=8.00/s error_rate=0.00% ETA_h=18.24 disk_free_GB=628.3
+2026-12-16 14:08:52,876 INFO pass_0 progress=13524/45850 processed=13000 tiles=216384 request_rate=8.00/s error_rate=0.00% ETA_h=17.96 disk_free_GB=627.8
+2026-12-16 14:25:34,124 INFO pass_0 progress=14024/45850 processed=13500 tiles=224384 request_rate=8.00/s error_rate=0.00% ETA_h=17.69 disk_free_GB=627.2
+2026-12-16 14:42:14,858 INFO pass_0 progress=14524/45850 processed=14000 tiles=232384 request_rate=8.00/s error_rate=0.00% ETA_h=17.41 disk_free_GB=626.6
+2026-12-16 14:58:55,414 INFO pass_0 progress=15024/45850 processed=14500 tiles=240384 request_rate=8.00/s error_rate=0.00% ETA_h=17.13 disk_free_GB=626.1
+2026-12-16 15:15:36,851 INFO pass_0 progress=15524/45850 processed=15000 tiles=248384 request_rate=8.00/s error_rate=0.00% ETA_h=16.85 disk_free_GB=625.6
+2026-12-16 15:32:13,425 INFO pass_0 progress=16024/45850 processed=15500 tiles=256384 request_rate=8.00/s error_rate=0.00% ETA_h=16.57 disk_free_GB=625.1
+2026-12-16 15:48:58,019 INFO pass_0 progress=16524/45850 processed=16000 tiles=264384 request_rate=8.00/s error_rate=0.00% ETA_h=16.30 disk_free_GB=624.6
+2026-12-16 16:05:34,390 INFO pass_0 progress=17024/45850 processed=16500 tiles=272384 request_rate=8.00/s error_rate=0.00% ETA_h=16.02 disk_free_GB=624.1
+2026-12-16 16:22:12,688 INFO pass_0 progress=17524/45850 processed=17000 tiles=280384 request_rate=8.00/s error_rate=0.00% ETA_h=15.74 disk_free_GB=623.5
+2026-12-16 16:38:53,986 INFO pass_0 progress=18024/45850 processed=17500 tiles=288384 request_rate=8.00/s error_rate=0.00% ETA_h=15.46 disk_free_GB=622.9
+2026-12-16 16:55:33,054 INFO pass_0 progress=18524/45850 processed=18000 tiles=296384 request_rate=8.00/s error_rate=0.00% ETA_h=15.18 disk_free_GB=622.4
+2026-12-16 17:12:13,247 INFO pass_0 progress=19024/45850 processed=18500 tiles=304384 request_rate=8.00/s error_rate=0.00% ETA_h=14.91 disk_free_GB=621.9
+2026-12-16 17:24:19,434 WARNING Request attempt 1/5 failed for pdata: ('Connection broken: IncompleteRead(0 bytes read, 45104 more expected)', IncompleteRead(0 bytes read, 45104 more expected))
+2026-12-16 17:28:56,357 INFO pass_0 progress=19524/45850 processed=19000 tiles=312384 request_rate=8.00/s error_rate=0.00% ETA_h=14.63 disk_free_GB=621.3
+2026-12-16 17:45:36,856 INFO pass_0 progress=20024/45850 processed=19500 tiles=320384 request_rate=8.00/s error_rate=0.00% ETA_h=14.35 disk_free_GB=620.7
+2026-12-16 18:02:14,615 INFO pass_0 progress=20524/45850 processed=20000 tiles=328384 request_rate=8.00/s error_rate=0.00% ETA_h=14.07 disk_free_GB=620.2
+2026-12-16 18:18:54,725 INFO pass_0 progress=21024/45850 processed=20500 tiles=336384 request_rate=8.00/s error_rate=0.00% ETA_h=13.79 disk_free_GB=619.7
+2026-12-16 18:35:34,318 INFO pass_0 progress=21524/45850 processed=21000 tiles=344384 request_rate=8.00/s error_rate=0.00% ETA_h=13.52 disk_free_GB=619.1
+2026-12-16 18:52:12,611 INFO pass_0 progress=22024/45850 processed=21500 tiles=352384 request_rate=8.00/s error_rate=0.00% ETA_h=13.24 disk_free_GB=618.6
+2026-12-16 19:08:56,738 INFO pass_0 progress=22524/45850 processed=22000 tiles=360384 request_rate=8.00/s error_rate=0.00% ETA_h=12.96 disk_free_GB=618.0
+2026-12-16 19:21:39,545 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-16 19:21:41,038 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-16 19:22:11,923 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-16 19:25:34,095 INFO pass_0 progress=23024/45850 processed=22500 tiles=368384 request_rate=8.00/s error_rate=0.00% ETA_h=12.68 disk_free_GB=617.5
+2026-12-16 19:42:16,807 INFO pass_0 progress=23524/45850 processed=23000 tiles=376384 request_rate=8.00/s error_rate=0.00% ETA_h=12.41 disk_free_GB=617.0
+2026-12-16 19:58:56,898 INFO pass_0 progress=24024/45850 processed=23500 tiles=384384 request_rate=8.00/s error_rate=0.00% ETA_h=12.13 disk_free_GB=616.5
+2026-12-16 20:15:37,238 INFO pass_0 progress=24524/45850 processed=24000 tiles=392384 request_rate=8.00/s error_rate=0.00% ETA_h=11.85 disk_free_GB=615.9
+2026-12-16 20:32:16,100 INFO pass_0 progress=25024/45850 processed=24500 tiles=400384 request_rate=8.00/s error_rate=0.00% ETA_h=11.57 disk_free_GB=615.4
+2026-12-16 20:48:55,953 INFO pass_0 progress=25524/45850 processed=25000 tiles=408384 request_rate=8.00/s error_rate=0.00% ETA_h=11.29 disk_free_GB=614.9
+2026-12-16 21:05:33,198 INFO pass_0 progress=26024/45850 processed=25500 tiles=416384 request_rate=8.00/s error_rate=0.00% ETA_h=11.02 disk_free_GB=614.3
+2026-12-16 21:22:14,971 INFO pass_0 progress=26524/45850 processed=26000 tiles=424384 request_rate=8.00/s error_rate=0.00% ETA_h=10.74 disk_free_GB=613.7
+2026-12-16 21:38:55,380 INFO pass_0 progress=27024/45850 processed=26500 tiles=432384 request_rate=8.00/s error_rate=0.00% ETA_h=10.46 disk_free_GB=613.2
+2026-12-16 21:55:32,571 INFO pass_0 progress=27524/45850 processed=27000 tiles=440384 request_rate=8.00/s error_rate=0.00% ETA_h=10.18 disk_free_GB=612.7
+2026-12-16 22:12:14,505 INFO pass_0 progress=28024/45850 processed=27500 tiles=448384 request_rate=8.00/s error_rate=0.00% ETA_h=9.90 disk_free_GB=612.2
+2026-12-16 22:28:56,120 INFO pass_0 progress=28524/45850 processed=28000 tiles=456384 request_rate=8.00/s error_rate=0.00% ETA_h=9.63 disk_free_GB=608.4
+2026-12-16 22:45:38,534 INFO pass_0 progress=29024/45850 processed=28500 tiles=464384 request_rate=8.00/s error_rate=0.00% ETA_h=9.35 disk_free_GB=600.9
+2026-12-16 23:02:16,636 INFO pass_0 progress=29524/45850 processed=29000 tiles=472384 request_rate=8.00/s error_rate=0.00% ETA_h=9.07 disk_free_GB=600.3
+2026-12-16 23:18:55,821 INFO pass_0 progress=30024/45850 processed=29500 tiles=480384 request_rate=8.00/s error_rate=0.00% ETA_h=8.79 disk_free_GB=599.8
+2026-12-16 23:35:37,252 INFO pass_0 progress=30524/45850 processed=30000 tiles=488384 request_rate=8.00/s error_rate=0.00% ETA_h=8.52 disk_free_GB=599.2
+2026-12-16 23:52:13,422 INFO pass_0 progress=31024/45850 processed=30500 tiles=496384 request_rate=8.00/s error_rate=0.00% ETA_h=8.24 disk_free_GB=598.7
+2026-12-17 00:08:56,939 INFO pass_0 progress=31524/45850 processed=31000 tiles=504384 request_rate=8.00/s error_rate=0.00% ETA_h=7.96 disk_free_GB=598.2
+2026-12-17 00:25:39,271 INFO pass_0 progress=32024/45850 processed=31500 tiles=512384 request_rate=8.00/s error_rate=0.00% ETA_h=7.68 disk_free_GB=597.7
+2026-12-17 00:42:12,885 INFO pass_0 progress=32524/45850 processed=32000 tiles=520384 request_rate=8.00/s error_rate=0.00% ETA_h=7.40 disk_free_GB=597.2
+2026-12-17 00:58:57,009 INFO pass_0 progress=33024/45850 processed=32500 tiles=528384 request_rate=8.00/s error_rate=0.00% ETA_h=7.13 disk_free_GB=596.7
+2026-12-17 01:15:36,590 INFO pass_0 progress=33524/45850 processed=33000 tiles=536384 request_rate=8.00/s error_rate=0.00% ETA_h=6.85 disk_free_GB=596.1
+2026-12-17 01:32:17,632 INFO pass_0 progress=34024/45850 processed=33500 tiles=544384 request_rate=8.00/s error_rate=0.00% ETA_h=6.57 disk_free_GB=595.5
+2026-12-17 01:48:53,845 INFO pass_0 progress=34524/45850 processed=34000 tiles=552384 request_rate=8.00/s error_rate=0.00% ETA_h=6.29 disk_free_GB=594.9
+2026-12-17 02:05:34,674 INFO pass_0 progress=35024/45850 processed=34500 tiles=560384 request_rate=8.00/s error_rate=0.00% ETA_h=6.02 disk_free_GB=594.3
+2026-12-17 02:22:15,699 INFO pass_0 progress=35524/45850 processed=35000 tiles=568384 request_rate=8.00/s error_rate=0.00% ETA_h=5.74 disk_free_GB=593.7
+2026-12-17 02:38:57,948 INFO pass_0 progress=36024/45850 processed=35500 tiles=576384 request_rate=8.00/s error_rate=0.00% ETA_h=5.46 disk_free_GB=593.3
+2026-12-17 02:55:35,438 INFO pass_0 progress=36524/45850 processed=36000 tiles=584384 request_rate=8.00/s error_rate=0.00% ETA_h=5.18 disk_free_GB=592.7
+2026-12-17 03:12:17,168 INFO pass_0 progress=37024/45850 processed=36500 tiles=592384 request_rate=8.00/s error_rate=0.00% ETA_h=4.90 disk_free_GB=592.2
+2026-12-17 03:28:59,547 INFO pass_0 progress=37524/45850 processed=37000 tiles=600384 request_rate=8.00/s error_rate=0.00% ETA_h=4.63 disk_free_GB=591.6
+2026-12-17 03:45:36,237 INFO pass_0 progress=38024/45850 processed=37500 tiles=608384 request_rate=8.00/s error_rate=0.00% ETA_h=4.35 disk_free_GB=591.1
+2026-12-17 04:02:14,135 INFO pass_0 progress=38524/45850 processed=38000 tiles=616384 request_rate=8.00/s error_rate=0.00% ETA_h=4.07 disk_free_GB=590.7
+2026-12-17 04:18:57,442 INFO pass_0 progress=39024/45850 processed=38500 tiles=624384 request_rate=8.00/s error_rate=0.00% ETA_h=3.79 disk_free_GB=590.1
+2026-12-17 04:35:36,074 INFO pass_0 progress=39524/45850 processed=39000 tiles=632384 request_rate=8.00/s error_rate=0.00% ETA_h=3.51 disk_free_GB=589.6
+2026-12-17 04:52:15,182 INFO pass_0 progress=40024/45850 processed=39500 tiles=640384 request_rate=8.00/s error_rate=0.00% ETA_h=3.24 disk_free_GB=589.1
+2026-12-17 05:08:56,241 INFO pass_0 progress=40524/45850 processed=40000 tiles=648384 request_rate=8.00/s error_rate=0.00% ETA_h=2.96 disk_free_GB=588.5
+2026-12-17 05:25:36,117 INFO pass_0 progress=41024/45850 processed=40500 tiles=656384 request_rate=8.00/s error_rate=0.00% ETA_h=2.68 disk_free_GB=588.0
+2026-12-17 05:42:14,879 INFO pass_0 progress=41524/45850 processed=41000 tiles=664384 request_rate=8.00/s error_rate=0.00% ETA_h=2.40 disk_free_GB=587.5
+2026-12-17 05:47:25,402 WARNING Request attempt 1/5 failed for pdata: 500 Server Error: Internal Server Error for url: https://mapsv0.bdimg.com/?qt=pdata&sid=09000300121905271557595199H&pos=2_5&z=4
+2026-12-17 05:58:55,236 INFO pass_0 progress=42024/45850 processed=41500 tiles=672384 request_rate=8.00/s error_rate=0.00% ETA_h=2.13 disk_free_GB=587.1
+2026-12-17 06:15:37,057 INFO pass_0 progress=42524/45850 processed=42000 tiles=680384 request_rate=8.00/s error_rate=0.00% ETA_h=1.85 disk_free_GB=586.5
+2026-12-17 06:32:19,023 INFO pass_0 progress=43024/45850 processed=42500 tiles=688384 request_rate=8.00/s error_rate=0.00% ETA_h=1.57 disk_free_GB=585.9
+2026-12-17 06:48:53,926 INFO pass_0 progress=43524/45850 processed=43000 tiles=696384 request_rate=8.00/s error_rate=0.00% ETA_h=1.29 disk_free_GB=585.4
+2026-12-17 07:05:33,172 INFO pass_0 progress=44024/45850 processed=43500 tiles=704384 request_rate=8.00/s error_rate=0.00% ETA_h=1.01 disk_free_GB=584.9
+2026-12-17 07:22:16,533 INFO pass_0 progress=44524/45850 processed=44000 tiles=712384 request_rate=8.00/s error_rate=0.00% ETA_h=0.74 disk_free_GB=584.4
+2026-12-17 07:38:56,582 INFO pass_0 progress=45024/45850 processed=44500 tiles=720384 request_rate=8.00/s error_rate=0.00% ETA_h=0.46 disk_free_GB=583.9
+2026-12-17 07:55:36,774 INFO pass_0 progress=45524/45850 processed=45000 tiles=728384 request_rate=8.00/s error_rate=0.00% ETA_h=0.18 disk_free_GB=583.3
+2026-12-17 08:06:21,974 INFO pass_0 progress=45850/45850 processed=45326 tiles=733600 request_rate=8.00/s error_rate=0.00% ETA_h=0.00 disk_free_GB=583.1
+2026-12-17 08:06:22,217 INFO Download passes complete; verifying 45849 generated files
+2026-12-17 08:09:21,041 INFO Verification progress=5000/45849 invalid=0 ETA_h=0.41
+2026-12-17 08:12:28,260 INFO Verification progress=10000/45849 invalid=0 ETA_h=0.36
+2026-12-17 08:15:34,954 INFO Verification progress=15000/45849 invalid=0 ETA_h=0.32
+2026-12-17 08:18:38,025 INFO Verification progress=20000/45849 invalid=0 ETA_h=0.26
+2026-12-17 08:21:45,131 INFO Verification progress=25000/45849 invalid=0 ETA_h=0.21
+2026-12-17 08:24:50,043 INFO Verification progress=30000/45849 invalid=0 ETA_h=0.16
+2026-12-17 08:27:56,608 INFO Verification progress=35000/45849 invalid=0 ETA_h=0.11
+2026-12-17 08:30:58,781 INFO Verification progress=40000/45849 invalid=0 ETA_h=0.06
+2026-12-17 08:34:05,549 INFO Verification progress=45000/45849 invalid=0 ETA_h=0.01
+2026-12-17 08:34:36,365 INFO Verification progress=45849/45849 invalid=0 ETA_h=0.00
+2026-12-17 08:34:36,396 INFO Stage 3 production finished in 92348.2 seconds: success=44681 partial=1168 failed=1 invalid=0
+2026-12-17 13:06:14,968 INFO Stage 3 production started: {'source': 'D:\\XZP\\baidu_svi_leafon_2026-12\\census_buffer\\quality_gated_selected.csv', 'manifest': 'manifest_buffer.csv', 'report': 'stage3_buffer_report.json', 'verify_report': 'verify_report_buffer.txt', 'limit': None, 'seed': 42, 'rate': 8.0, 'concurrency': 8, 'jpeg_quality': 92, 'retry_passes': 2, 'min_free_gb': 20.0}
+2026-12-17 13:06:15,105 INFO Selected=13839 cached=42 pending=13797 estimated_remaining_GB=14.77 disk_free_GB=581.74
+2026-12-17 13:23:01,394 INFO pass_0 progress=542/13839 processed=500 tiles=8672 request_rate=8.00/s error_rate=0.00% ETA_h=7.43 disk_free_GB=581.2
+2026-12-17 13:38:44,280 WARNING Request attempt 1/5 failed for pdata: 504 Server Error: Gateway Timeout for url: https://mapsv0.bdimg.com/?qt=pdata&sid=01000300001310130903444405W&pos=1_4&z=4
+2026-12-17 13:39:40,571 INFO pass_0 progress=1042/13839 processed=1000 tiles=16672 request_rate=8.00/s error_rate=0.01% ETA_h=7.13 disk_free_GB=580.7
+2026-12-17 13:47:26,422 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-17 13:47:27,770 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-17 13:47:39,545 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-17 13:48:51,411 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-17 13:49:30,071 WARNING Request attempt 1/5 failed for pdata: 500 Server Error: Internal Server Error for url: https://mapsv0.bdimg.com/?qt=pdata&sid=01000300001310141014246015W&pos=2_2&z=4
+2026-12-17 13:49:53,407 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-17 13:49:57,322 WARNING Request attempt 1/5 failed for pdata: 500 Server Error: Internal Server Error for url: https://mapsv0.bdimg.com/?qt=pdata&sid=01000300001310141029230935V&pos=2_0&z=4
+2026-12-17 13:56:21,471 INFO pass_0 progress=1542/13839 processed=1500 tiles=24672 request_rate=8.00/s error_rate=0.03% ETA_h=6.85 disk_free_GB=580.1
+2026-12-17 14:13:02,067 INFO pass_0 progress=2042/13839 processed=2000 tiles=32672 request_rate=8.00/s error_rate=0.02% ETA_h=6.57 disk_free_GB=579.6
+2026-12-17 14:29:43,070 INFO pass_0 progress=2542/13839 processed=2500 tiles=40672 request_rate=8.00/s error_rate=0.02% ETA_h=6.29 disk_free_GB=579.1
+2026-12-17 14:46:20,704 INFO pass_0 progress=3042/13839 processed=3000 tiles=48672 request_rate=8.00/s error_rate=0.02% ETA_h=6.00 disk_free_GB=578.5
+2026-12-17 15:00:54,077 WARNING Request attempt 1/5 failed for pdata: HTTPSConnectionPool(host='mapsv0.bdimg.com', port=443): Read timed out. (read timeout=25.0)
+2026-12-17 15:02:59,577 INFO pass_0 progress=3542/13839 processed=3500 tiles=56672 request_rate=8.00/s error_rate=0.02% ETA_h=5.72 disk_free_GB=578.0
+2026-12-17 15:13:18,073 INFO Stage 3 production started: {'source': 'D:\\XZP\\baidu_svi_leafon_2026-12\\census_buffer\\quality_gated_selected.csv', 'manifest': 'manifest_buffer.csv', 'report': 'stage3_buffer_report.json', 'verify_report': 'verify_report_buffer.txt', 'limit': None, 'seed': 42, 'rate': 8.0, 'concurrency': 8, 'jpeg_quality': 92, 'retry_passes': 2, 'min_free_gb': 20.0}
+2026-12-17 15:13:18,649 INFO Selected=13839 cached=3624 pending=10215 estimated_remaining_GB=10.93 disk_free_GB=577.91

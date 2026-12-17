@@ -1,0 +1,197 @@
+{
+  "stage": "1_full_production",
+  "strategy_version": "hq_targeted_fast_v2",
+  "arguments": {
+    "limit": null,
+    "seed": 42,
+    "rate": 8.0,
+    "concurrency": 6,
+    "zones": "inner_ring",
+    "max_buffer_m": null,
+    "retry_passes": 2,
+    "output_dir": "D:\\XZP\\baidu_svi_leafon_2026-12\\census"
+  },
+  "points": 70424,
+  "cached_result_strategies_at_start": {
+    "hq_adaptive_v1": 200,
+    "hq_targeted_fast_v2": 1024
+  },
+  "newly_processed_points": 69200,
+  "retry_passes_used": 0,
+  "baseline": {
+    "points": 70424,
+    "current_success": 69481,
+    "current_failed": 943,
+    "no_leafon": 4843,
+    "no_current_pano": 623,
+    "selected_points": 64602,
+    "selected_unique_pids": 46540,
+    "current_distance_p50_m": 8.871362933233048,
+    "current_distance_p90_m": 50.73233291630468,
+    "current_over_30m_points": 18590,
+    "current_over_30m_percent": 26.756,
+    "distance_p50_m": 9.603240172175177,
+    "distance_p90_m": 50.8161012451728,
+    "over_30m_points": 17272,
+    "over_30m_percent_of_selected": 26.736,
+    "over_50m_points": 6899,
+    "gap_p50_years": 1.0,
+    "gap_p90_years": 4.0,
+    "gap_max_years": 11,
+    "status_counts": {
+      "ok": 47199,
+      "metadata_missing": 356,
+      "no_leafon": 4843,
+      "review_30_50": 10373,
+      "spatial_review": 6899,
+      "metadata_fallback": 131,
+      "no_current_pano": 623
+    }
+  },
+  "expanded": {
+    "points": 70424,
+    "current_success": 70063,
+    "current_failed": 361,
+    "no_leafon": 433,
+    "no_current_pano": 37,
+    "selected_points": 69954,
+    "selected_unique_pids": 49113,
+    "current_distance_p50_m": 9.065405391456348,
+    "current_distance_p90_m": 51.340773503784,
+    "current_over_30m_points": 19031,
+    "current_over_30m_percent": 27.163,
+    "distance_p50_m": 11.45738048749584,
+    "distance_p90_m": 54.762089079946634,
+    "over_30m_points": 20593,
+    "over_30m_percent_of_selected": 29.438,
+    "over_50m_points": 8963,
+    "gap_p50_years": 1.0,
+    "gap_p90_years": 4.0,
+    "gap_max_years": 10,
+    "status_counts": {
+      "ok": 49360,
+      "review_30_50": 11630,
+      "spatial_review": 8963,
+      "no_leafon": 433,
+      "no_current_pano": 37,
+      "metadata_fallback": 1
+    }
+  },
+  "targeted_expansion_points": 12852,
+  "quality_gate": {
+    "accepted_points": 60998,
+    "accepted_unique_pids": 45850,
+    "accepted_percent": 86.615,
+    "adaptive_rescue_points": 3425,
+    "baseline_points": 57573,
+    "spatial_review_points": 8956,
+    "no_leafon_points": 470,
+    "distance_p50_m": 8.501138596400018,
+    "distance_p90_m": 38.95346093216289,
+    "over_30m_points": 11636,
+    "missing_capture_date_pids": 0
+  },
+  "sel_yyyymm_year_month": {
+    "2013": {
+      "07": 14,
+      "08": 718,
+      "09": 2012,
+      "10": 4020
+    },
+    "2014": {
+      "04": 130
+    },
+    "2015": {
+      "04": 853
+    },
+    "2017": {
+      "05": 71,
+      "08": 2785,
+      "09": 6613,
+      "10": 2954
+    },
+    "2019": {
+      "05": 38879,
+      "06": 461,
+      "07": 7
+    },
+    "2020": {
+      "04": 81,
+      "05": 6,
+      "06": 32,
+      "07": 16,
+      "08": 536,
+      "10": 36
+    },
+    "2021": {
+      "08": 5,
+      "09": 9,
+      "10": 8
+    },
+    "2022": {
+      "07": 32
+    },
+    "2023": {
+      "06": 494,
+      "07": 93,
+      "08": 28,
+      "09": 105
+    }
+  },
+  "gap_years_counts": {
+    "-10.0": 3,
+    "-8.0": 19,
+    "-7.0": 5,
+    "-6.0": 126,
+    "-5.0": 16,
+    "-4.0": 975,
+    "-3.0": 72,
+    "-2.0": 181,
+    "-1.0": 66,
+    "0.0": 18594,
+    "1.0": 15564,
+    "2.0": 13315,
+    "3.0": 4606,
+    "4.0": 3392,
+    "5.0": 396,
+    "6.0": 495,
+    "7.0": 1752,
+    "8.0": 1130,
+    "9.0": 21,
+    "10.0": 3
+  },
+  "api_calls_this_run_by_category": {
+    "qsdata_base": 69200,
+    "sdata_current": 81832,
+    "qsdata_expand_30m": 100944,
+    "sdata_selected": 44034,
+    "qsdata_expand_60m": 74624
+  },
+  "logical_cache": {
+    "initial_requests": 10344,
+    "final_requests": 380978,
+    "new_unique_requests": 370634
+  },
+  "metadata_status_counts_this_run": {
+    "no_data": 649,
+    "ok": 130038,
+    "invalid": 1
+  },
+  "request_stats": {
+    "attempts": 370640,
+    "successes": 370634,
+    "failures": 6,
+    "error_rate": 1.6188214979494928e-05,
+    "measured_attempts_per_second": 7.990201870518671
+  },
+  "stage3_estimates": {
+    "unique_pids": 45850,
+    "tile_requests_at_16_per_pid": 733600,
+    "output_GB_at_pilot_average_1_070364_MB": 49.076,
+    "hours_at_8_requests_per_second": 25.472
+  },
+  "timeline_rows": 665844,
+  "processing_seconds": 46386.813,
+  "processing_minutes": 773.114,
+  "output_dir": "D:\\XZP\\baidu_svi_leafon_2026-12\\census"
+}

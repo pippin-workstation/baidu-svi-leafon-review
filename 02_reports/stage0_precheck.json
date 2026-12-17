@@ -1,0 +1,73 @@
+{
+  "stage": "0",
+  "started_at": "2026-12-15T08:00:23.498715+00:00",
+  "points_csv": "D:\\XZP\\baidu_svi_leafon_2026-12\\data\\points.csv",
+  "total_rows": 143421,
+  "counts": {
+    "inner_ring": {
+      "actual": 70424,
+      "expected": 70424,
+      "match": true
+    },
+    "buffer_3km": {
+      "actual": 72997,
+      "expected": 72997,
+      "match": true
+    }
+  },
+  "verify_report": "D:\\baidu_svi\\baidu_pano_innerring_3km\\verify_report.txt",
+  "geometry": {
+    "source": "https://overpass-api.de/api/interpreter",
+    "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\data\\inner_ring.geojson",
+    "ways": 123,
+    "vertices": 1185,
+    "segments": 1062
+  },
+  "distance_by_zone": {
+    "inner_ring": {
+      "p50": 1442.455,
+      "p90": 3009.445,
+      "max": 3931.513
+    },
+    "buffer_3km": {
+      "p50": 1599.922,
+      "p90": 2739.495,
+      "max": 3078.576
+    }
+  },
+  "distance_overall": {
+    "p50": 1530.069,
+    "p90": 2839.807,
+    "max": 3931.513
+  },
+  "disk": {
+    "free_bytes": 643436453888,
+    "free_GB": 643.436,
+    "required_GB": 100,
+    "meets_100_GB": true
+  },
+  "connectivity": {
+    "ok": true,
+    "http_status": 404,
+    "elapsed_ms": 360.0
+  },
+  "interface_samples_path": "D:\\XZP\\baidu_svi_leafon_2026-12\\data\\interface_samples.csv",
+  "interface_coordinate_convention": "sdata X/Y are integer hundredths of BD-09MC; divide by 100 before inverse conversion",
+  "interface_samples_ok": 5,
+  "interface_samples_total": 5,
+  "coordinate_tests": {
+    "tests_run": 4,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "max_roundtrip_error_m": 0.14523187680810395,
+    "threshold_m": 1.0
+  },
+  "request_stats": {
+    "attempts": 15,
+    "successes": 15,
+    "failures": 0,
+    "error_rate": 0.0
+  },
+  "elapsed_seconds": 3.609
+}

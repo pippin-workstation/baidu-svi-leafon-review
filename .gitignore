@@ -1,0 +1,19 @@
+# Street-view imagery and derived binaries must never enter git.
+# The `panos` junction points to ~49 GB of raw Baidu street-view JPGs.
+panos/
+04_contact_sheets/
+05_full_samples/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.parquet
+*.zip
+*.tar
+*.gz
+*.sqlite
+*.sqlite-*
+work/

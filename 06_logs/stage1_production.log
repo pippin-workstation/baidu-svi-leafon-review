@@ -1,0 +1,127 @@
+2026-12-15 17:59:28,055 INFO Production Stage 1 started: {'limit': 24, 'seed': 42, 'rate': 8.0, 'concurrency': 6, 'zones': 'inner_ring', 'max_buffer_m': None, 'retry_passes': 2, 'output_dir': 'D:\\XZP\\baidu_svi_leafon_2026-12\\census\\production_smoke'}
+2026-12-15 17:59:28,273 INFO Scope points=24 cached=24 pending=0 strategies={'hq_adaptive_v1': 24} initial_cache=10201
+2026-12-15 17:59:28,273 INFO All points complete; building full census outputs
+2026-12-15 17:59:28,307 INFO Production Stage 1 finished in 0.2 seconds
+2026-12-15 17:59:33,742 INFO Production Stage 1 started: {'limit': 24, 'seed': 44, 'rate': 8.0, 'concurrency': 6, 'zones': 'inner_ring', 'max_buffer_m': None, 'retry_passes': 2, 'output_dir': 'D:\\XZP\\baidu_svi_leafon_2026-12\\census\\production_smoke_uncached'}
+2026-12-15 17:59:33,890 INFO Scope points=24 cached=0 pending=24 strategies={} initial_cache=10201
+2026-12-15 17:59:51,161 INFO pass_0 progress=24/24 processed=24 failed=0 request_rate=8.21/s error_rate=0.00% ETA_h=0.00
+2026-12-15 17:59:51,165 INFO All points complete; building full census outputs
+2026-12-15 17:59:51,195 INFO Production Stage 1 finished in 17.5 seconds
+2026-12-15 18:00:18,080 INFO Production Stage 1 started: {'limit': None, 'seed': 42, 'rate': 8.0, 'concurrency': 6, 'zones': 'inner_ring', 'max_buffer_m': None, 'retry_passes': 2, 'output_dir': 'D:\\XZP\\baidu_svi_leafon_2026-12\\census'}
+2026-12-15 18:00:18,407 INFO Scope points=70424 cached=1224 pending=69200 strategies={'hq_adaptive_v1': 200, 'hq_targeted_fast_v2': 1024} initial_cache=10344
+2026-12-15 18:15:02,156 INFO pass_0 progress=2224/70424 processed=1000 failed=0 request_rate=8.01/s error_rate=0.00% ETA_h=16.75
+2026-12-15 18:29:49,097 INFO pass_0 progress=3224/70424 processed=2000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=16.53
+2026-12-15 18:42:52,998 INFO pass_0 progress=4224/70424 processed=3000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=15.66
+2026-12-15 18:56:34,106 INFO pass_0 progress=5224/70424 processed=4000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=15.29
+2026-12-15 19:07:47,250 INFO pass_0 progress=6224/70424 processed=5000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=14.44
+2026-12-15 19:19:33,476 INFO pass_0 progress=7224/70424 processed=6000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=13.91
+2026-12-15 19:33:15,037 INFO pass_0 progress=8224/70424 processed=7000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=13.77
+2026-12-15 19:45:22,055 INFO pass_0 progress=9224/70424 processed=8000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=13.40
+2026-12-15 19:55:27,892 INFO pass_0 progress=10224/70424 processed=9000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=12.84
+2026-12-15 20:06:00,876 INFO pass_0 progress=11224/70424 processed=10000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=12.40
+2026-12-15 20:17:34,902 INFO pass_0 progress=12224/70424 processed=11000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=12.11
+2026-12-15 20:30:13,813 INFO pass_0 progress=13224/70424 processed=12000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=11.91
+2026-12-15 20:30:58,962 WARNING Request attempt 1/5 failed for qsdata: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-15 20:30:59,070 WARNING Request attempt 1/5 failed for qsdata: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-15 20:30:59,224 WARNING Request attempt 1/5 failed for sdata: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-15 20:30:59,336 WARNING Request attempt 1/5 failed for sdata: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-15 20:30:59,446 WARNING Request attempt 1/5 failed for sdata: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-15 20:30:59,570 WARNING Request attempt 1/5 failed for qsdata: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-15 20:42:42,317 INFO pass_0 progress=14224/70424 processed=13000 failed=0 request_rate=7.97/s error_rate=0.01% ETA_h=11.70
+2026-12-15 20:53:02,586 INFO pass_0 progress=15224/70424 processed=14000 failed=0 request_rate=7.97/s error_rate=0.01% ETA_h=11.35
+2026-12-15 21:03:57,760 INFO pass_0 progress=16224/70424 processed=15000 failed=0 request_rate=7.97/s error_rate=0.01% ETA_h=11.06
+2026-12-15 21:15:46,344 INFO pass_0 progress=17224/70424 processed=16000 failed=0 request_rate=7.97/s error_rate=0.01% ETA_h=10.83
+2026-12-15 21:28:40,588 INFO pass_0 progress=18224/70424 processed=17000 failed=0 request_rate=7.98/s error_rate=0.01% ETA_h=10.66
+2026-12-15 21:41:08,329 INFO pass_0 progress=19224/70424 processed=18000 failed=0 request_rate=7.98/s error_rate=0.01% ETA_h=10.47
+2026-12-15 21:52:20,932 INFO pass_0 progress=20224/70424 processed=19000 failed=0 request_rate=7.98/s error_rate=0.01% ETA_h=10.22
+2026-12-15 22:02:54,823 INFO pass_0 progress=21224/70424 processed=20000 failed=0 request_rate=7.98/s error_rate=0.01% ETA_h=9.95
+2026-12-15 22:12:38,387 INFO pass_0 progress=22224/70424 processed=21000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=9.65
+2026-12-15 22:24:02,650 INFO pass_0 progress=23224/70424 processed=22000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=9.43
+2026-12-15 22:35:10,866 INFO pass_0 progress=24224/70424 processed=23000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=9.20
+2026-12-15 22:45:58,514 INFO pass_0 progress=25224/70424 processed=24000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=8.97
+2026-12-15 22:56:10,638 INFO pass_0 progress=26224/70424 processed=25000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=8.72
+2026-12-15 23:06:18,987 INFO pass_0 progress=27224/70424 processed=26000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=8.47
+2026-12-15 23:16:28,033 INFO pass_0 progress=28224/70424 processed=27000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=8.24
+2026-12-15 23:27:40,314 INFO pass_0 progress=29224/70424 processed=28000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=8.03
+2026-12-15 23:36:51,766 INFO pass_0 progress=30224/70424 processed=29000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=7.78
+2026-12-15 23:46:53,808 INFO pass_0 progress=31224/70424 processed=30000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=7.55
+2026-12-15 23:55:46,756 INFO pass_0 progress=32224/70424 processed=31000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=7.30
+2026-12-16 00:06:40,774 INFO pass_0 progress=33224/70424 processed=32000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=7.10
+2026-12-16 00:17:19,379 INFO pass_0 progress=34224/70424 processed=33000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=6.89
+2026-12-16 00:27:48,385 INFO pass_0 progress=35224/70424 processed=34000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=6.69
+2026-12-16 00:36:55,329 INFO pass_0 progress=36224/70424 processed=35000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=6.46
+2026-12-16 00:44:49,783 INFO pass_0 progress=37224/70424 processed=36000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=6.22
+2026-12-16 00:54:17,171 INFO pass_0 progress=38224/70424 processed=37000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=6.00
+2026-12-16 01:04:26,011 INFO pass_0 progress=39224/70424 processed=38000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=5.80
+2026-12-16 01:14:01,010 INFO pass_0 progress=40224/70424 processed=39000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=5.60
+2026-12-16 01:23:28,776 INFO pass_0 progress=41224/70424 processed=40000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=5.39
+2026-12-16 01:32:24,701 INFO pass_0 progress=42224/70424 processed=41000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=5.18
+2026-12-16 01:42:50,443 INFO pass_0 progress=43224/70424 processed=42000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=4.99
+2026-12-16 01:52:13,167 INFO pass_0 progress=44224/70424 processed=43000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=4.79
+2026-12-16 02:00:54,458 INFO pass_0 progress=45224/70424 processed=44000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=4.59
+2026-12-16 02:09:39,075 INFO pass_0 progress=46224/70424 processed=45000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=4.39
+2026-12-16 02:20:53,263 INFO pass_0 progress=47224/70424 processed=46000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=4.21
+2026-12-16 02:30:28,302 INFO pass_0 progress=48224/70424 processed=47000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=4.02
+2026-12-16 02:41:25,298 INFO pass_0 progress=49224/70424 processed=48000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=3.84
+2026-12-16 02:50:34,233 INFO pass_0 progress=50224/70424 processed=49000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=3.64
+2026-12-16 03:01:37,676 INFO pass_0 progress=51224/70424 processed=50000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=3.46
+2026-12-16 03:14:00,629 INFO pass_0 progress=52224/70424 processed=51000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=3.29
+2026-12-16 03:25:46,972 INFO pass_0 progress=53224/70424 processed=52000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=3.12
+2026-12-16 03:34:51,750 INFO pass_0 progress=54224/70424 processed=53000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=2.93
+2026-12-16 03:50:36,825 INFO pass_0 progress=55224/70424 processed=54000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=2.77
+2026-12-16 04:05:22,283 INFO pass_0 progress=56224/70424 processed=55000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=2.60
+2026-12-16 04:16:53,313 INFO pass_0 progress=57224/70424 processed=56000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=2.42
+2026-12-16 04:27:35,947 INFO pass_0 progress=58224/70424 processed=57000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=2.24
+2026-12-16 04:37:23,189 INFO pass_0 progress=59224/70424 processed=58000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=2.05
+2026-12-16 04:48:32,632 INFO pass_0 progress=60224/70424 processed=59000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=1.87
+2026-12-16 04:59:08,041 INFO pass_0 progress=61224/70424 processed=60000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=1.68
+2026-12-16 05:09:51,260 INFO pass_0 progress=62224/70424 processed=61000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=1.50
+2026-12-16 05:24:49,701 INFO pass_0 progress=63224/70424 processed=62000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=1.32
+2026-12-16 05:39:31,769 INFO pass_0 progress=64224/70424 processed=63000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=1.15
+2026-12-16 05:49:52,217 INFO pass_0 progress=65224/70424 processed=64000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=0.96
+2026-12-16 06:02:26,118 INFO pass_0 progress=66224/70424 processed=65000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=0.78
+2026-12-16 06:16:51,103 INFO pass_0 progress=67224/70424 processed=66000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=0.60
+2026-12-16 06:29:30,021 INFO pass_0 progress=68224/70424 processed=67000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=0.41
+2026-12-16 06:41:19,930 INFO pass_0 progress=69224/70424 processed=68000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=0.22
+2026-12-16 06:51:12,327 INFO pass_0 progress=70224/70424 processed=69000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=0.04
+2026-12-16 06:53:08,264 INFO pass_0 progress=70424/70424 processed=69200 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=0.00
+2026-12-16 06:53:08,316 INFO All points complete; building full census outputs
+2026-12-16 06:53:09,752 INFO Timeline flatten progress=10000/70424 rows=98086
+2026-12-16 06:53:10,801 INFO Timeline flatten progress=20000/70424 rows=203250
+2026-12-16 06:53:11,751 INFO Timeline flatten progress=30000/70424 rows=298836
+2026-12-16 06:53:12,645 INFO Timeline flatten progress=40000/70424 rows=391882
+2026-12-16 06:53:13,541 INFO Timeline flatten progress=50000/70424 rows=474000
+2026-12-16 06:53:14,635 INFO Timeline flatten progress=60000/70424 rows=572881
+2026-12-16 06:53:15,794 INFO Timeline flatten progress=70000/70424 rows=663002
+2026-12-16 06:53:22,976 INFO Accepted and excluded point sets share one or more pids
+2026-12-16 06:53:25,499 INFO Production Stage 1 finished in 46386.8 seconds
+2026-12-17 08:35:10,486 INFO Production Stage 1 started: {'limit': None, 'seed': 42, 'rate': 8.0, 'concurrency': 6, 'zones': 'buffer_3km', 'max_buffer_m': 1000.0, 'retry_passes': 2, 'output_dir': 'D:\\XZP\\baidu_svi_leafon_2026-12\\census_buffer', 'report_name': 'stage1_buffer_report.json'}
+2026-12-17 08:35:13,032 INFO Scope points=22278 cached=0 pending=22278 strategies={} initial_cache=380978
+2026-12-17 08:45:34,131 INFO pass_0 progress=1000/22278 processed=1000 failed=0 request_rate=7.98/s error_rate=0.00% ETA_h=3.69
+2026-12-17 08:58:53,050 INFO pass_0 progress=2000/22278 processed=2000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=4.01
+2026-12-17 09:10:43,918 INFO pass_0 progress=3000/22278 processed=3000 failed=0 request_rate=7.99/s error_rate=0.00% ETA_h=3.81
+2026-12-17 09:25:54,203 INFO pass_0 progress=4000/22278 processed=4000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=3.86
+2026-12-17 09:39:17,398 INFO pass_0 progress=5000/22278 processed=5000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=3.69
+2026-12-17 09:51:47,930 INFO pass_0 progress=6000/22278 processed=6000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=3.46
+2026-12-17 10:03:06,729 INFO pass_0 progress=7000/22278 processed=7000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=3.20
+2026-12-17 10:17:13,091 INFO pass_0 progress=8000/22278 processed=8000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=3.04
+2026-12-17 10:30:55,405 INFO pass_0 progress=9000/22278 processed=9000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=2.85
+2026-12-17 10:44:14,842 INFO pass_0 progress=10000/22278 processed=10000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=2.64
+2026-12-17 10:55:07,104 INFO pass_0 progress=11000/22278 processed=11000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=2.39
+2026-12-17 11:07:50,474 INFO pass_0 progress=12000/22278 processed=12000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=2.18
+2026-12-17 11:18:40,379 INFO pass_0 progress=13000/22278 processed=13000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=1.94
+2026-12-17 11:29:23,474 INFO pass_0 progress=14000/22278 processed=14000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=1.72
+2026-12-17 11:41:31,905 INFO pass_0 progress=15000/22278 processed=15000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=1.51
+2026-12-17 11:51:27,795 INFO pass_0 progress=16000/22278 processed=16000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=1.28
+2026-12-17 12:03:29,006 INFO pass_0 progress=17000/22278 processed=17000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=1.08
+2026-12-17 12:16:42,036 INFO pass_0 progress=18000/22278 processed=18000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=0.88
+2026-12-17 12:30:11,275 INFO pass_0 progress=19000/22278 processed=19000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=0.68
+2026-12-17 12:41:43,532 INFO pass_0 progress=20000/22278 processed=20000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=0.47
+2026-12-17 12:54:16,271 INFO pass_0 progress=21000/22278 processed=21000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=0.26
+2026-12-17 13:02:54,201 INFO pass_0 progress=22000/22278 processed=22000 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=0.06
+2026-12-17 13:05:44,786 INFO pass_0 progress=22278/22278 processed=22278 failed=0 request_rate=8.00/s error_rate=0.00% ETA_h=0.00
+2026-12-17 13:05:44,805 INFO All points complete; building full census outputs
+2026-12-17 13:05:45,957 INFO Timeline flatten progress=10000/22278 rows=108124
+2026-12-17 13:05:46,956 INFO Timeline flatten progress=20000/22278 rows=206884
+2026-12-17 13:05:49,114 INFO Accepted and excluded point sets share one or more pids
+2026-12-17 13:05:49,879 INFO Production Stage 1 finished in 16239.2 seconds

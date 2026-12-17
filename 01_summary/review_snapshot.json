@@ -1,0 +1,36 @@
+{
+  "snapshot_time": "2026-12-17T15:13:53+08:00",
+  "inner": {
+    "status": "complete_and_verified",
+    "points": 70424,
+    "accepted_points": 60998,
+    "selected_unique_pids": 45850,
+    "success": 44681,
+    "partial": 1168,
+    "failed": 1,
+    "generated_and_verified": 45849,
+    "invalid_files": 0,
+    "total_GB": 48.982644565
+  },
+  "buffer": {
+    "status": "download_in_progress",
+    "points": 22278,
+    "accepted_points": 18623,
+    "selected_unique_pids": 13839,
+    "overlap_with_inner_pids": 42,
+    "completed_or_recorded": 3637,
+    "generated_images": 3637,
+    "pending": 10202,
+    "status_counts": {
+      "pending": 10202,
+      "ok": 3554,
+      "partial": 83
+    }
+  },
+  "image_link": {
+    "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\panos",
+    "type": "junction",
+    "target": "D:\\XZP\\baidu_svi_leafon_2026-12\\panos"
+  },
+  "disk_free_GB": 577.696
+}

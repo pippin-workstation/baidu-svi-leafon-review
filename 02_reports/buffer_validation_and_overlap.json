@@ -1,0 +1,15 @@
+{
+  "validation": "OK",
+  "buffer_points": 22278,
+  "timeline_rows": 221592,
+  "accepted_points": 18623,
+  "accepted_unique_pids": 13839,
+  "excluded_points": 3655,
+  "overlap_with_inner_pids": 42,
+  "new_pids_to_download": 13797,
+  "estimated_new_tile_requests": 220752,
+  "estimated_new_output_GB": 14.74,
+  "estimated_new_download_hours_at_8_rps": 7.665,
+  "capture_dates_complete": true,
+  "disk_free_GB": 581.742
+}

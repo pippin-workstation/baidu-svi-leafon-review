@@ -1,0 +1,403 @@
+{
+  "snapshot_time": "2026-12-17T15:13:53+08:00",
+  "review_root": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package",
+  "copied_files": [
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\data\\stage0_report.json",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\02_reports\\stage0_precheck.json",
+      "bytes": 1855
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\data\\coordinate_test.json",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\02_reports\\coordinate_tests.json",
+      "bytes": 815
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census\\stage1_full_inner_report.json",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\02_reports\\stage1_inner.json",
+      "bytes": 4819
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census_buffer\\stage1_buffer_report.json",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\02_reports\\stage1_buffer.json",
+      "bytes": 4631
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census_buffer\\validation_and_overlap.json",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\02_reports\\buffer_validation_and_overlap.json",
+      "bytes": 435
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census\\stage2_report.json",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\02_reports\\stage2_pilot.json",
+      "bytes": 2477
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census\\stage3_inner_report.json",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\02_reports\\stage3_inner.json",
+      "bytes": 43441
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\verify_report_inner.txt",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\02_reports\\verify_report_inner.txt",
+      "bytes": 34075
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census\\quality_gated_selected.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\selected_inner.csv",
+      "bytes": 6251550
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census_buffer\\quality_gated_selected.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\selected_buffer.csv",
+      "bytes": 1887123
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\manifest_inner.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\download_manifest_inner.csv",
+      "bytes": 8287016
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census\\quality_gated_points.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\point_results_inner.csv",
+      "bytes": 12573680
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census_buffer\\quality_gated_points.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\point_results_buffer.csv",
+      "bytes": 3996084
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census\\quality_gate_excluded.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\excluded_inner.csv",
+      "bytes": 1782557
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census_buffer\\quality_gate_excluded.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\excluded_buffer.csv",
+      "bytes": 693730
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census\\timeline.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\timeline_inner.csv",
+      "bytes": 79661852
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\census_buffer\\timeline.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\timeline_buffer.csv",
+      "bytes": 26407640
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2013.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\04_contact_sheets\\2013.jpg",
+      "bytes": 432601
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2014.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\04_contact_sheets\\2014.jpg",
+      "bytes": 12491
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2015.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\04_contact_sheets\\2015.jpg",
+      "bytes": 49812
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2017.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\04_contact_sheets\\2017.jpg",
+      "bytes": 768744
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2019.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\04_contact_sheets\\2019.jpg",
+      "bytes": 3092796
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2020.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\04_contact_sheets\\2020.jpg",
+      "bytes": 51447
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2021.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\04_contact_sheets\\2021.jpg",
+      "bytes": 11877
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2022.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\04_contact_sheets\\2022.jpg",
+      "bytes": 11511
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2023.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\04_contact_sheets\\2023.jpg",
+      "bytes": 66012
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2013\\01000300001309271225390505E.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2013\\01000300001309271225390505E.jpg",
+      "bytes": 1142621
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2013\\01000300001309301055505245J.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2013\\01000300001309301055505245J.jpg",
+      "bytes": 1520293
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2013\\01000300001310031131287445Y.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2013\\01000300001310031131287445Y.jpg",
+      "bytes": 1526626
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2013\\01000300001310121126540405Y.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2013\\01000300001310121126540405Y.jpg",
+      "bytes": 1813180
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2013\\01000300001310181321535155Y.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2013\\01000300001310181321535155Y.jpg",
+      "bytes": 1251660
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2014\\01000300001404141419463715K.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2014\\01000300001404141419463715K.jpg",
+      "bytes": 1547786
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2015\\09000300001504110556428615B.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2015\\09000300001504110556428615B.jpg",
+      "bytes": 2404294
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2015\\09000300001504110616187675B.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2015\\09000300001504110616187675B.jpg",
+      "bytes": 2209486
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2015\\09000300001504120404374901A.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2015\\09000300001504120404374901A.jpg",
+      "bytes": 2570403
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2015\\09000300001504120631348405R.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2015\\09000300001504120631348405R.jpg",
+      "bytes": 2175133
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2015\\09000300001504160818003431A.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2015\\09000300001504160818003431A.jpg",
+      "bytes": 1551673
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2017\\09000300121708300750179297I.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2017\\09000300121708300750179297I.jpg",
+      "bytes": 1184063
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2017\\09000300121709011118285161A.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2017\\09000300121709011118285161A.jpg",
+      "bytes": 1324899
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2017\\09000300121709031406254221A.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2017\\09000300121709031406254221A.jpg",
+      "bytes": 1498454
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2017\\09000300121709041034126191Y.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2017\\09000300121709041034126191Y.jpg",
+      "bytes": 1992282
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2017\\09000300121709051145556546A.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2017\\09000300121709051145556546A.jpg",
+      "bytes": 1598738
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2019\\09000300121905170834044239Y.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2019\\09000300121905170834044239Y.jpg",
+      "bytes": 1346761
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2019\\09000300121905171157388277I.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2019\\09000300121905171157388277I.jpg",
+      "bytes": 1698916
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2019\\09000300121905191026495779Y.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2019\\09000300121905191026495779Y.jpg",
+      "bytes": 2545867
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2019\\09000300121905191706311979U.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2019\\09000300121905191706311979U.jpg",
+      "bytes": 1619063
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2019\\09000300121905211342036898P.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2019\\09000300121905211342036898P.jpg",
+      "bytes": 1433311
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2020\\0900030012200821102948104Q3.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2020\\0900030012200821102948104Q3.jpg",
+      "bytes": 1212730
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2020\\0900030012200821103642539Q3.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2020\\0900030012200821103642539Q3.jpg",
+      "bytes": 1897581
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2020\\0900030012200821142215210Q3.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2020\\0900030012200821142215210Q3.jpg",
+      "bytes": 2116852
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2020\\0900030012200821155859731Q3.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2020\\0900030012200821155859731Q3.jpg",
+      "bytes": 1314033
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2020\\0900030012200821160224691Q3.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2020\\0900030012200821160224691Q3.jpg",
+      "bytes": 983285
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2021\\0900030012211031115020681GF.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2021\\0900030012211031115020681GF.jpg",
+      "bytes": 1231804
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2022\\0900030012220731140209411GC.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2022\\0900030012220731140209411GC.jpg",
+      "bytes": 947859
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2023\\0900030012230604125004007HH.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2023\\0900030012230604125004007HH.jpg",
+      "bytes": 594746
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2023\\09000300122306211342249115O.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2023\\09000300122306211342249115O.jpg",
+      "bytes": 1381770
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2023\\09000300122306211345202855O.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2023\\09000300122306211345202855O.jpg",
+      "bytes": 1010956
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2023\\0900030012230622102439082HH.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2023\\0900030012230622102439082HH.jpg",
+      "bytes": 1165484
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\2023\\0900030012230912091930237HH.jpg",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\2023\\0900030012230912091930237HH.jpg",
+      "bytes": 1165687
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_full\\manifest.csv",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\05_full_samples\\manifest.csv",
+      "bytes": 5785
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\logs\\stage0.log",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\06_logs\\stage0.log",
+      "bytes": 40451
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\logs\\stage1_production.log",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\06_logs\\stage1_production.log",
+      "bytes": 16328
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\logs\\stage2.log",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\06_logs\\stage2.log",
+      "bytes": 7648
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\logs\\stage3_production.log",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\06_logs\\stage3_production.log",
+      "bytes": 22246
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\baidu_common.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\baidu_common.py",
+      "bytes": 6151
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\coordinates.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\coordinates.py",
+      "bytes": 7441
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\quality_gate.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\quality_gate.py",
+      "bytes": 5921
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\stage0_precheck.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\stage0_precheck.py",
+      "bytes": 20353
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\stage1_census.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\stage1_census.py",
+      "bytes": 31827
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\stage1_fast.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\stage1_fast.py",
+      "bytes": 19184
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\stage1_production.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\stage1_production.py",
+      "bytes": 15199
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\stage2_pilot.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\stage2_pilot.py",
+      "bytes": 18522
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\stage3_production.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\stage3_production.py",
+      "bytes": 12800
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\test_coordinates.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\test_coordinates.py",
+      "bytes": 1857
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\validate_stage1.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\validate_stage1.py",
+      "bytes": 2006
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\validate_stage1_fast.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\validate_stage1_fast.py",
+      "bytes": 2174
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\validate_stage1_production.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\validate_stage1_production.py",
+      "bytes": 3488
+    },
+    {
+      "source": "D:\\XZP\\baidu_svi_leafon_2026-12\\scripts\\validate_stage2.py",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\07_scripts\\validate_stage2.py",
+      "bytes": 2040
+    },
+    {
+      "source": "SQLite snapshot",
+      "path": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\03_manifests\\download_manifest_buffer_progress.csv",
+      "bytes": 1952118
+    }
+  ],
+  "readme": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\README_审阅说明.md",
+  "snapshot": "D:\\XZP\\baidu_svi_leafon_2026-12\\review_package\\01_summary\\review_snapshot.json"
+}

@@ -1,0 +1,65 @@
+2026-12-15 17:28:11,075 INFO Stage 2 pilot started: {'count': 500, 'seed': 42, 'rate': 8.0, 'concurrency': 8, 'jpeg_quality': 92}
+2026-12-15 17:28:11,088 INFO Pilot selected 500 unique panoramas
+2026-12-15 17:29:07,175 INFO pilot progress=25/500 tiles=400 request_rate=8.09/s error_rate=0.00% ETA=17.8 min
+2026-12-15 17:29:59,440 INFO pilot progress=50/500 tiles=800 request_rate=8.04/s error_rate=0.00% ETA=16.3 min
+2026-12-15 17:30:23,896 INFO pilot progress=63/500 tiles=1008 request_rate=8.03/s error_rate=0.00% ETA=15.4 min
+2026-12-15 17:30:46,817 INFO pilot progress=75/500 tiles=1200 request_rate=8.03/s error_rate=0.00% ETA=14.7 min
+2026-12-15 17:31:37,119 INFO pilot progress=100/500 tiles=1600 request_rate=8.03/s error_rate=0.00% ETA=13.7 min
+2026-12-15 17:32:26,932 INFO pilot progress=125/500 tiles=2000 request_rate=8.02/s error_rate=0.00% ETA=12.8 min
+2026-12-15 17:33:17,139 INFO pilot progress=150/500 tiles=2400 request_rate=8.01/s error_rate=0.00% ETA=11.9 min
+2026-12-15 17:34:05,367 INFO pilot progress=175/500 tiles=2800 request_rate=8.01/s error_rate=0.00% ETA=11.0 min
+2026-12-15 17:34:33,090 INFO pilot progress=188/500 tiles=3008 request_rate=8.01/s error_rate=0.00% ETA=10.6 min
+2026-12-15 17:34:57,305 INFO pilot progress=200/500 tiles=3200 request_rate=8.01/s error_rate=0.00% ETA=10.2 min
+2026-12-15 17:35:47,342 INFO pilot progress=225/500 tiles=3600 request_rate=8.01/s error_rate=0.00% ETA=9.3 min
+2026-12-15 17:36:33,825 INFO pilot progress=250/500 tiles=4000 request_rate=8.01/s error_rate=0.00% ETA=8.4 min
+2026-12-15 17:37:28,263 INFO pilot progress=275/500 tiles=4400 request_rate=8.01/s error_rate=0.00% ETA=7.6 min
+2026-12-15 17:38:16,225 INFO pilot progress=300/500 tiles=4800 request_rate=8.01/s error_rate=0.00% ETA=6.7 min
+2026-12-15 17:38:41,979 INFO pilot progress=313/500 tiles=5008 request_rate=8.01/s error_rate=0.00% ETA=6.3 min
+2026-12-15 17:39:08,000 INFO pilot progress=325/500 tiles=5200 request_rate=8.01/s error_rate=0.00% ETA=5.9 min
+2026-12-15 17:39:58,566 INFO pilot progress=350/500 tiles=5600 request_rate=8.01/s error_rate=0.00% ETA=5.1 min
+2026-12-15 17:40:49,749 INFO pilot progress=375/500 tiles=6000 request_rate=8.01/s error_rate=0.00% ETA=4.2 min
+2026-12-15 17:41:38,247 INFO pilot progress=400/500 tiles=6400 request_rate=8.01/s error_rate=0.00% ETA=3.4 min
+2026-12-15 17:42:24,852 INFO pilot progress=425/500 tiles=6800 request_rate=8.01/s error_rate=0.00% ETA=2.5 min
+2026-12-15 17:42:45,911 WARNING Request attempt 1/5 failed for pdata: 404 Client Error: Not Found for url: https://mapsv0.bdimg.com/?qt=pdata&sid=09000300121905181358250169U&pos=1_0&z=4
+2026-12-15 17:42:47,532 WARNING Request attempt 2/5 failed for pdata: 404 Client Error: Not Found for url: https://mapsv0.bdimg.com/?qt=pdata&sid=09000300121905181358250169U&pos=1_0&z=4
+2026-12-15 17:42:49,756 WARNING Request attempt 3/5 failed for pdata: 404 Client Error: Not Found for url: https://mapsv0.bdimg.com/?qt=pdata&sid=09000300121905181358250169U&pos=1_0&z=4
+2026-12-15 17:42:52,772 INFO pilot progress=438/500 tiles=7008 request_rate=8.01/s error_rate=0.04% ETA=2.1 min
+2026-12-15 17:42:53,927 WARNING Request attempt 4/5 failed for pdata: 404 Client Error: Not Found for url: https://mapsv0.bdimg.com/?qt=pdata&sid=09000300121905181358250169U&pos=1_0&z=4
+2026-12-15 17:43:02,166 WARNING Request attempt 5/5 failed for pdata: 404 Client Error: Not Found for url: https://mapsv0.bdimg.com/?qt=pdata&sid=09000300121905181358250169U&pos=1_0&z=4
+2026-12-15 17:43:36,381 INFO Stage 2 pilot started: {'count': 500, 'seed': 42, 'rate': 8.0, 'concurrency': 8, 'jpeg_quality': 92}
+2026-12-15 17:43:36,391 INFO Pilot selected 500 unique panoramas
+2026-12-15 17:43:36,417 INFO pilot progress=25/500 tiles=400 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,422 INFO pilot progress=50/500 tiles=800 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,423 INFO pilot progress=63/500 tiles=1008 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,424 INFO pilot progress=75/500 tiles=1200 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,426 INFO pilot progress=100/500 tiles=1600 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,431 INFO pilot progress=125/500 tiles=2000 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,432 INFO pilot progress=150/500 tiles=2400 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,432 INFO pilot progress=175/500 tiles=2800 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,441 INFO pilot progress=188/500 tiles=3008 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,441 INFO pilot progress=200/500 tiles=3200 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,442 INFO pilot progress=225/500 tiles=3600 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,443 INFO pilot progress=250/500 tiles=4000 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,444 INFO pilot progress=275/500 tiles=4400 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,445 INFO pilot progress=300/500 tiles=4800 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,446 INFO pilot progress=313/500 tiles=5008 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,446 INFO pilot progress=325/500 tiles=5200 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,447 INFO pilot progress=350/500 tiles=5600 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,448 INFO pilot progress=375/500 tiles=6000 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,449 INFO pilot progress=400/500 tiles=6400 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,450 INFO pilot progress=425/500 tiles=6800 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:36,451 INFO pilot progress=438/500 tiles=7008 request_rate=0.00/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:43:46,786 INFO pilot progress=450/500 tiles=7200 request_rate=8.46/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:44:33,619 INFO pilot progress=475/500 tiles=7600 request_rate=8.09/s error_rate=0.00% ETA=0.1 min
+2026-12-15 17:45:20,101 INFO pilot progress=500/500 tiles=8000 request_rate=8.02/s error_rate=0.00% ETA=0.0 min
+2026-12-15 17:45:20,120 INFO Downloading 33 full-panorama audit samples
+2026-12-15 17:46:29,476 INFO Contact sheet year=2013 panos=49 path=D:\XZP\baidu_svi_leafon_2026-12\pilot_sheets\2013.jpg
+2026-12-15 17:46:29,541 INFO Contact sheet year=2014 panos=1 path=D:\XZP\baidu_svi_leafon_2026-12\pilot_sheets\2014.jpg
+2026-12-15 17:46:29,859 INFO Contact sheet year=2015 panos=5 path=D:\XZP\baidu_svi_leafon_2026-12\pilot_sheets\2015.jpg
+2026-12-15 17:46:35,212 INFO Contact sheet year=2017 panos=85 path=D:\XZP\baidu_svi_leafon_2026-12\pilot_sheets\2017.jpg
+2026-12-15 17:46:56,755 INFO Contact sheet year=2019 panos=343 path=D:\XZP\baidu_svi_leafon_2026-12\pilot_sheets\2019.jpg
+2026-12-15 17:46:57,136 INFO Contact sheet year=2020 panos=6 path=D:\XZP\baidu_svi_leafon_2026-12\pilot_sheets\2020.jpg
+2026-12-15 17:46:57,202 INFO Contact sheet year=2021 panos=1 path=D:\XZP\baidu_svi_leafon_2026-12\pilot_sheets\2021.jpg
+2026-12-15 17:46:57,264 INFO Contact sheet year=2022 panos=1 path=D:\XZP\baidu_svi_leafon_2026-12\pilot_sheets\2022.jpg
+2026-12-15 17:46:57,760 INFO Contact sheet year=2023 panos=8 path=D:\XZP\baidu_svi_leafon_2026-12\pilot_sheets\2023.jpg
+2026-12-15 17:47:15,658 INFO Stage 2 pilot finished in 219.3 seconds

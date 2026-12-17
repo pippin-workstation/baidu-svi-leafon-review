@@ -1,0 +1,73 @@
+{
+  "stage": "2_pilot",
+  "arguments": {
+    "count": 500,
+    "seed": 42,
+    "rate": 8.0,
+    "concurrency": 8,
+    "jpeg_quality": 92
+  },
+  "source_selected": "D:\\XZP\\baidu_svi_leafon_2026-12\\census\\fast_benchmark\\quality_gated_selected.csv",
+  "pilot_panoramas": 500,
+  "success": 488,
+  "partial": 11,
+  "failed": 1,
+  "success_rate": 0.976,
+  "bad_tiles": 33,
+  "decode_failures": 0,
+  "wrong_size_tiles": 0,
+  "low_std_tiles": 17,
+  "average_bytes": 1070364.4108216432,
+  "average_MB": 1.0703644108216432,
+  "median_MB": 1.068025,
+  "total_GB": 0.534111841,
+  "full_audit_samples": 33,
+  "full_audit_bad_tiles": 44,
+  "request_stats": {
+    "attempts": 1360,
+    "successes": 1360,
+    "failures": 0,
+    "error_rate": 0.0,
+    "network_seconds": 170.03100000001723,
+    "measured_attempts_per_second": 7.998541442442038,
+    "scope": "resumed network phase; initial phase also measured approximately 8.01 requests/s"
+  },
+  "verification": {
+    "checked_files": 499,
+    "invalid": []
+  },
+  "full_verification": {
+    "checked_files": 33,
+    "invalid": []
+  },
+  "contact_sheets": {
+    "2013": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2013.jpg",
+    "2014": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2014.jpg",
+    "2015": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2015.jpg",
+    "2017": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2017.jpg",
+    "2019": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2019.jpg",
+    "2020": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2020.jpg",
+    "2021": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2021.jpg",
+    "2022": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2022.jpg",
+    "2023": "D:\\XZP\\baidu_svi_leafon_2026-12\\pilot_sheets\\2023.jpg"
+  },
+  "full_estimate": {
+    "estimated_unique_pid": 60072,
+    "tile_requests": 961152,
+    "output_GB_using_measured_average": 64.29893088687774,
+    "days_at_measured_rate": 1.3908091274511214,
+    "hours_at_measured_rate": 33.37941905882691
+  },
+  "disk_free_GB": 642.80813568,
+  "processing_seconds": 219.26500000001397,
+  "logical_tile_requirements": {
+    "middle_band_tiles": 8000,
+    "full_audit_extra_tiles": 528,
+    "total": 8528
+  },
+  "full_audit_decode_failures": 0,
+  "full_audit_wrong_size_tiles": 0,
+  "full_audit_low_std_tiles": 44,
+  "request_related_missing_tiles": 16,
+  "total_wall_seconds_including_first_run": 1144.657
+}
